@@ -1,0 +1,73 @@
+# =========================
+# Dependencies
+# =========================
+node_modules/
+
+# =========================
+# Build outputs (Vite / React)
+# =========================
+dist/
+dist-react/
+
+# =========================
+# Electron build outputs
+# =========================
+dist-electron/
+release/
+out/
+build/
+*.asar
+*.blockmap
+
+# Electron Builder / Forge outputs
+*.exe
+*.dmg
+*.AppImage
+*.snap
+*.deb
+
+# unpacked Electron apps (VERY IMPORTANT)
+win-unpacked/
+*-unpacked/
+
+# =========================
+# Logs
+# =========================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# =========================
+# Local / environment files
+# =========================
+.env
+.env.*
+!.env.example
+*.local
+
+# =========================
+# OS / system files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# IDE / editor
+# =========================
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# =========================
+# Optional: Vite cache
+# =========================
+.vite/

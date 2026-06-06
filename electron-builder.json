@@ -1,0 +1,17 @@
+{
+  "appId": "com.electron.app",
+  "productName": "elec",
+  "directories": {
+    "output": "release"
+  },
+  "files": ["dist-react/**", "dist-electron/**", "package.json"],
+  "icon": "build/icon.ico",
+  "win": {
+    "target": "nsis",
+    "artifactName": "elec-setup.exe"
+  },
+  "nsis": {
+    "oneClick": true,
+    "createDesktopShortcut": true
+  }
+}
